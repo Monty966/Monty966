@@ -52,7 +52,7 @@ A single-page home for my links, with a dark card layout that adapts to narrow s
 
 A read-only Windows dashboard for listening ports, active TCP connections, and UDP endpoints. Search by app, address, or port, and use security flags to review network bindings, app signatures, and matching active Microsoft Defender records. Reports stay on your PC.
 
-[Download Windows Port Monitor (ZIP)](https://github.com/Monty966/Monty966/raw/refs/heads/windows-port-monitor/Windows-Port-Monitor.zip)
+[View the project and usage guide](https://github.com/Monty966/windows-port-monitor) · [Download Windows Port Monitor (ZIP)](https://github.com/Monty966/windows-port-monitor/raw/refs/heads/main/Windows-Port-Monitor.zip)
 
 ## Tech Stack
 
