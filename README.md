@@ -18,9 +18,11 @@ const monty = {
   github: "Monty966",
   focus: ["Small web tools", "Browser interfaces", "Public APIs"],
   featuredProject: "GitHub Profile Analyzer",
-  site: "Personal Link Hub"
+  site: "https://monty966.github.io/"
 };
 ```
+
+[Visit my Personal Link Hub](https://monty966.github.io/)
 
 ## Featured Projects
 
