@@ -50,7 +50,7 @@ A single-page home for my links, with a dark card layout that adapts to narrow s
 
 **Windows PowerShell · HTML · JavaScript**
 
-A read-only dashboard for TCP listeners, active connections, and UDP endpoints on your Windows PC. Search by app, address, or port and see what each local binding means.
+A read-only Windows dashboard for listening ports, active TCP connections, and UDP endpoints. Search by app, address, or port, and use security flags to review network bindings, app signatures, and matching active Microsoft Defender records. Reports stay on your PC.
 
 [Download Windows Port Monitor (ZIP)](https://github.com/Monty966/Monty966/raw/refs/heads/windows-port-monitor/Windows-Port-Monitor.zip)
 
