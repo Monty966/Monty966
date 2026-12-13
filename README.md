@@ -7,6 +7,7 @@
 [![GitHub profile](https://img.shields.io/badge/GitHub-Monty966-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Monty966)
 [![GitHub Profile Analyzer](https://img.shields.io/badge/Project-Profile%20Analyzer-3B6FC2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Monty966/github-profile_analyzer)
 [![Personal site source](https://img.shields.io/badge/Site-Source%20Code-6D43B5?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/Monty966/Monty966.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassanwaleed966)
 
 </div>
 
