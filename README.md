@@ -46,6 +46,14 @@ A single-page home for my links, with a dark card layout that adapts to narrow s
 
 [![Personal Link Hub source code](https://img.shields.io/badge/Code-Personal%20Link%20Hub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/Monty966/Monty966.github.io)
 
+### Windows Port Monitor
+
+**Windows PowerShell · HTML · JavaScript**
+
+A read-only dashboard for TCP listeners, active connections, and UDP endpoints on your Windows PC. Search by app, address, or port and see what each local binding means.
+
+[Download Windows Port Monitor (ZIP)](https://github.com/Monty966/Monty966/raw/refs/heads/windows-port-monitor/Windows-Port-Monitor.zip)
+
 ## Tech Stack
 
 ![HTML](https://img.shields.io/badge/HTML-BA3925?style=for-the-badge&logo=html5&logoColor=white)
